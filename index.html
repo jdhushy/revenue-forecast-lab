@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Forecast Lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="hero"><div><p>FY2027 / SYNTHETIC SAAS CASE STUDY</p><h1>Revenue Forecast Lab</h1><p>Model subscription and Professional Services revenue, then compare the drivers behind each forecast.</p></div><button id="download">Export forecast CSV</button></header>
+<main>
+<section class="panel controls" aria-label="Forecast controls">
+<label>Scenario<select id="scenario"></select></label>
+<label>ARR method<select id="arr"></select></label>
+<label>Professional Services method<select id="services"></select></label>
+</section>
+<details class="panel" id="assumptions"><summary>Forecast assumptions</summary><div id="inputs" class="controls"></div></details>
+<section id="metrics" class="metrics" aria-label="Annual forecast metrics"></section>
+<section class="panel"><h2>Monthly revenue forecast</h2><div class="legend"><span>Subscription revenue</span><span>Professional Services</span></div><div id="chart" class="chart"></div></section>
+<section class="panel"><h2>Compare forecasting methods</h2><p class="muted">Each row uses the current assumptions. Differences are against the selected method for that revenue stream.</p><div id="comparison" class="table-wrap"></div></section>
+<section class="panel"><h2>Monthly revenue and ARR bridge</h2><p class="muted">ARR is an annualised balance. Subscription and services revenue are monthly flows. Amounts in £k.</p><div id="bridge" class="table-wrap"></div></section>
+<section class="panel"><h2>Professional Services delivery</h2><p id="delivery-note" class="muted"></p><div id="delivery" class="table-wrap"></div></section>
+<details class="panel"><summary>Source data</summary><div id="sources"></div></details>
+</main>
+</body>
+</html>
